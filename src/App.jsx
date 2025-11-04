@@ -25,8 +25,7 @@ function App() {
     <div className='container'>
 
       <button onClick={getImage}>get a random image of a dog</button>
-      
-      <img className='dogImage' src={dogImage} alt='iaof a dog'/>
+      <img className='dogImage' src={dogImage} alt='image of a dog'/>
     </div>
     
   )
